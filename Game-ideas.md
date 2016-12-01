@@ -1,7 +1,7 @@
 # Unity-projektin peli-ideoita:
 
 ## Valittu peli:
-Biljardipeli
+3D tasohyppely
 
 ## Kolike Seikkailu
 * Taustatarina: Ahnas kuningas varasti pelaajan koliket. Pelaaja taistelee kuningaskunnan läpi saadakseen koliket takaisin.
