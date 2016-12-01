@@ -1,5 +1,8 @@
 # Unity-projektin peli-ideoita:
 
+## Valittu peli:
+Biljardipeli
+
 ## Kolike Seikkailu
 * Taustatarina: Ahnas kuningas varasti pelaajan koliket. Pelaaja taistelee kuningaskunnan läpi saadakseen koliket takaisin.
 * Genre: first/3rd person rpg, tyyliin miekka + kilpi tms
@@ -53,3 +56,9 @@
 * Genre: Driving Simulator
 * Pelaajan rooli: Ajella ympäri pelimaailmaa totellen liikennekäskyjä
 * Kohderyhmä: Suomalaiset autokoulun oppilaat
+
+## Biljardipeli
+* Taustatarina: 2 Pelaajaa pelaa biljardia
+* Genre: Liikuntapelit
+* Pelaajien roolit: Olla yksi pelaajista ja voittaa biljardin sääntöjen mukaisesti
+* Kohderyhmä: Pelaajat, jotka pitävät biljardista ja toisia ihmisiä vastaan pelaamisesta 
